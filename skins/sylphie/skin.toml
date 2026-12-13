@@ -1,8 +1,8 @@
 # Skin Sylphie (Mushoku Tensei)
 # Crédits des images :
 #   sticker.png  : Sylphiette, illustration officielle de l'anime Mushoku Tensei, © Rifujin na Magonote / MF Books / comité de production « Mushoku Tensei » (Studio Bind).
-#   fond.jpg     : Sylphie et Rudeus, auteur non précisé (image fournie par Kettelios-dev).
-#   panneau.jpg  : portrait de Sylphie, auteur non précisé (image fournie par Kettelios-dev).
+#   fond.jpg     : Rudeus et Sylphie, image de l'anime Mushoku Tensei saison 2 (épisode 12), © Rifujin na Magonote / MF Books / comité de production « Mushoku Tensei » (Studio Bind).
+#   panneau.jpg  : Sylphie, image de l'anime Mushoku Tensei saison 2, © Rifujin na Magonote / MF Books / comité de production « Mushoku Tensei » (Studio Bind).
 fond_image = "fond.jpg"
 fond_opacite = 0.35
 fond_ajustement = "couvrir"

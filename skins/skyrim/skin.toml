@@ -1,8 +1,8 @@
 # Skin Skyrim
 # Crédits des images :
 #   sticker.png  : logo de The Elder Scrolls V: Skyrim, © Bethesda Softworks (Wikimedia Commons, « Skyrim logo.png », CC BY-SA 4.0).
-#   fond.jpg     : paysage de Skyrim, auteur non précisé (image fournie par Kettelios-dev).
-#   panneau.jpg  : portrait Skyrim, auteur non précisé (image fournie par Kettelios-dev).
+#   fond.jpg     : dragon au-dessus d'un lac de Skyrim, fond d'écran diffusé depuis 2015, auteur d'origine introuvable.
+#   panneau.jpg  : « Dragon Ruins on the Mountain », fond d'écran (Mobile Abyss, Alpha Coders), auteur d'origine introuvable.
 fond_image = "fond.jpg"
 fond_opacite = 0.45
 fond_ajustement = "couvrir"

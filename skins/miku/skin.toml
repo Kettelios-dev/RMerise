@@ -1,8 +1,8 @@
 # Skin Hatsune Miku
 # Crédits des images :
 #   sticker.png  : illustration officielle de Hatsune Miku, © Crypton Future Media, INC. (piapro.net) ; usage non commercial.
-#   fond.jpg     : Hatsune Miku et cerisiers, auteur non précisé (image fournie par Kettelios-dev).
-#   panneau.jpg  : portrait de Hatsune Miku, auteur non précisé (image fournie par Kettelios-dev).
+#   fond.jpg     : Hatsune Miku et cerisiers, publié par Wallpapers Clan (wallpapers-clan.com, avril 2025), artiste non crédité par le site.
+#   panneau.jpg  : « glow » (chanson de keeno), illustration de Rella (x.com/rella).
 fond_image = "fond.jpg"
 fond_opacite = 0.35
 fond_ajustement = "couvrir"
