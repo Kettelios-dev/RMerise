@@ -1,0 +1,16 @@
+# Skin Skyrim
+# Crédits des images :
+#   sticker.png  : logo de The Elder Scrolls V: Skyrim, © Bethesda Softworks (Wikimedia Commons, « Skyrim logo.png », CC BY-SA 4.0).
+#   fond.jpg     : paysage de Skyrim, auteur non précisé (image fournie par Kettelios-dev).
+#   panneau.jpg  : portrait Skyrim, auteur non précisé (image fournie par Kettelios-dev).
+fond_image = "fond.jpg"
+fond_opacite = 0.45
+fond_ajustement = "couvrir"
+sticker_image = "sticker.png"
+sticker_hauteur = 220.0
+sticker_position = "bas-droite"
+sticker_opacite = 0.85
+sticker_marge = 24.0
+sticker_devant = false
+panneau_image = "panneau.jpg"
+panneau_opacite = 0.3

@@ -50,7 +50,7 @@ cargo test                       # conversions + aller-retour SQL sur les 5 SGBD
 ## Skin (image de fond, sticker, panneau)
 Section `[skin]` de `theme.toml` (ajoutée automatiquement), puis Affichage > Recharger le thème :
 `fond_image`, `sticker_image`, `panneau_image` (png/jpg/webp/gif, chemin relatif au dossier de
-l'exécutable, ex. `skins/cerise.png`), opacités, `fond_ajustement`, `sticker_position`,
+l'exécutable, ex. `skins/mon_image.png`), opacités, `fond_ajustement`, `sticker_position`,
 `sticker_hauteur`, `sticker_devant`, `panneau_couleur`. Choix du skin : Affichage > Skin (mémorisé dans theme.toml). Chaque sous-dossier de `skins/`
 qui contient un `skin.toml` est un skin ; « Créer un skin perso… » prépare un dossier modèle.
 Les images ne sont jamais incluses dans les exports PNG/SVG.
@@ -80,4 +80,4 @@ grille, mode sombre. Menu **Affichage > Recharger le thème** pour appliquer san
 - Thème, skins (dossier `skins`, à créer via Affichage > Skin) et bibliothèque sont rangés à côté de l'exécutable ;
   si son dossier est en lecture seule
   : `%APPDATA%\Rmerise`, `~/Library/Application Support/Rmerise` ou `~/.config/rmerise`.
-- Les skins personnels (miku, skyrim, sylphie) sont exclus de git par `.gitignore` : ne pas les publier.
+- Skins fournis : `miku`, `skyrim`, `sylphie`. Les auteurs de chaque image sont indiqués en tête de leur `skin.toml` ; les images restent la propriété de leurs auteurs.

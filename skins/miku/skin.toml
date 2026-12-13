@@ -1,0 +1,16 @@
+# Skin Hatsune Miku
+# Crédits des images :
+#   sticker.png  : illustration officielle de Hatsune Miku, © Crypton Future Media, INC. (piapro.net) ; usage non commercial.
+#   fond.jpg     : Hatsune Miku et cerisiers, auteur non précisé (image fournie par Kettelios-dev).
+#   panneau.jpg  : portrait de Hatsune Miku, auteur non précisé (image fournie par Kettelios-dev).
+fond_image = "fond.jpg"
+fond_opacite = 0.35
+fond_ajustement = "couvrir"
+sticker_image = "sticker.png"
+sticker_hauteur = 380.0
+sticker_position = "bas-droite"
+sticker_opacite = 1.0
+sticker_marge = 12.0
+sticker_devant = false
+panneau_image = "panneau.jpg"
+panneau_opacite = 0.3
