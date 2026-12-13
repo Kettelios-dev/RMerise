@@ -1,0 +1,63 @@
+# Compile Rmerise pour Windows, macOS et Linux.
+# Lancement : onglet Actions > « Paquets » > Run workflow, ou en poussant un tag v0.1.0.
+# Avec un tag, les paquets sont joints à une release GitHub.
+name: Paquets
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: powershell -ExecutionPolicy Bypass -File packaging\package.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: target/package/*.exe
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - name: Binaire universel (Apple Silicon + Intel)
+        run: |
+          cargo build --release --target aarch64-apple-darwin
+          cargo build --release --target x86_64-apple-darwin
+          lipo -create -output target/rmerise-universal target/aarch64-apple-darwin/release/rmerise target/x86_64-apple-darwin/release/rmerise
+      - run: bash packaging/package.sh macos target/rmerise-universal
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: target/package/*.zip
+  linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Bibliothèques système
+        run: sudo apt-get update && sudo apt-get install -y libgtk-3-dev libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev libssl-dev
+      - run: cargo build --release
+      - run: bash packaging/package.sh linux target/release/rmerise
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: target/package/*.tar.gz
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [windows, macos, linux]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: paquets
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: paquets/*

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Rmerise</string>
+  <key>CFBundleDisplayName</key><string>Rmerise</string>
+  <key>CFBundleIdentifier</key><string>fr.rmerise.app</string>
+  <key>CFBundleExecutable</key><string>rmerise</string>
+  <key>CFBundleIconFile</key><string>rmerise.icns</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>VERSION</string>
+  <key>CFBundleShortVersionString</key><string>VERSION</string>
+  <key>LSMinimumSystemVersion</key><string>11.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>CFBundleDocumentTypes</key>
+  <array><dict>
+    <key>CFBundleTypeName</key><string>Modèle Rmerise</string>
+    <key>CFBundleTypeExtensions</key><array><string>rmerise</string></array>
+    <key>CFBundleTypeRole</key><string>Editor</string>
+  </dict></array>
+</dict>
+</plist>

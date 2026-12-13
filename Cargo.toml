@@ -1,0 +1,22 @@
+[package]
+name = "rmerise"
+version = "0.1.0"
+edition = "2021"
+description = "Atelier de modélisation Merise : MCD, MLD, SQL, rétro-conception"
+
+[dependencies]
+eframe = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+rfd = "0.15"
+sqlparser = "0.52"
+resvg = "0.45"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
+
+[profile.release]
+opt-level = 3
+strip = true
+
+[build-dependencies]
+winresource = "0.1.34"

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Rmerise
+Comment=Modélisation Merise : MCD, MLD, SQL
+Exec=rmerise %f
+Icon=rmerise
+Terminal=false
+Categories=Development;Education;
+MimeType=application/x-rmerise;
